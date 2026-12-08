@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SmartCure</title>
+  <meta name="description" content="Smart tobacco curing monitoring and prediction.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Stack+Sans+Notch:wght@200..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#/live" aria-label="SmartCure home">
+        <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#26593C"/><path d="M9 23c0-8 4.6-13.2 14-14-.6 9-5.4 14-14 14Z" fill="#fff"/><path d="M9 23l7.5-7.5" stroke="#26593C" stroke-width="1.6" stroke-linecap="round"/><circle cx="23.5" cy="23.5" r="3" fill="#CC5933"/></svg>
+        <span class="brand__name stack-sans-notch-brand">SmartCure</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#/live" data-route="live"><i class="nav__live"></i>Live <span class="badge" data-live-badge hidden></span></a>
+        <a href="#/overview" data-route="overview">Overview</a>
+        <a href="#/predictions" data-route="predictions">Predictions</a>
+        <a href="#/alerts" data-route="alerts">Alerts <span class="badge" data-badge hidden></span></a>
+        <a href="#/controls" data-route="controls">Controls</a>
+        <a href="#/devices" data-route="devices">Devices</a>
+      </nav>
+      <div class="topbar__right">
+        <span class="barn-chip"><i data-barn-status class="dot dot--ok"></i>Barn 03</span>
+        <span class="clock" data-clock></span>
+        <span class="avatar" title="Rudo C. · Curing manager">RC</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="sim-banner" data-sim-only hidden>
+    <div class="container sim-banner__inner">
+      <span><b>Simulated cure.</b> This page shows the full system on demo data.</span>
+      <a href="#/live">See the live barn<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+
+  <main id="view" class="view"></main>
+
+  <footer class="footer container">
+    <span>SmartCure · Live uses the barn controller; the other pages are a simulated cure</span>
+    <div class="seg seg--sm" role="group" aria-label="Simulation speed" data-sim-only>
+      <button data-action="speed" data-speed="1">Live</button>
+      <button data-action="speed" data-speed="60">60×</button>
+      <button data-action="speed" data-speed="600">600×</button>
+    </div>
+  </footer>
+
+  <nav class="tabbar" aria-label="Main">
+    <a href="#/live" data-route="live"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 7.8a6 6 0 0 1 0 8.4M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg>Live<span class="badge" data-live-badge hidden></span></a>
+    <a href="#/overview" data-route="overview"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5.5h-5V20H5a1 1 0 0 1-1-1Z"/></svg>Demo</a>
+    <a href="#/predictions" data-route="predictions"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><path d="M12 3.5 13.9 10l6.6 2-6.6 2L12 20.5 10.1 14l-6.6-2 6.6-2Z"/></svg>Predict</a>
+    <a href="#/alerts" data-route="alerts"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5a6 6 0 0 1 12 0c0 5.5 2.2 7 2.2 7H3.8S6 15 6 9.5Z"/><path d="M10 19.5a2 2 0 0 0 4 0"/></svg>Alerts<span class="badge" data-badge hidden></span></a>
+    <a href="#/controls" data-route="controls"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>Controls</a>
+    <a href="#/devices" data-route="devices"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><rect x="6.5" y="6.5" width="11" height="11" rx="2.5"/><path d="M9.5 3v3.5M14.5 3v3.5M9.5 17.5V21M14.5 17.5V21M3 9.5h3.5M3 14.5h3.5M17.5 9.5H21M17.5 14.5H21"/></svg>Device</a>
+  </nav>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

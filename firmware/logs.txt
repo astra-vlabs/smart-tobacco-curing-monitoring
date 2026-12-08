@@ -1,0 +1,23 @@
+DHT11 + MQ-2 + Buzzer
+------------------------
+Temperature: 30.70 C
+Humidity: 31.00 %
+MQ-2 Analog: 646
+MQ-2 Digital: 0
+WARNING: GAS SENSOR THRESHOLD EXCEEDED!
+BUZZER: ON
+------------------------
+Temperature: 30.70 C
+Humidity: 31.00 %
+MQ-2 Analog: 437
+MQ-2 Digital: 0
+WARNING: GAS SENSOR THRESHOLD EXCEEDED!
+BUZZER: ON
+------------------------
+Temperature: 30.70 C
+Humidity: 31.00 %
+MQ-2 Analog: 281
+MQ-2 Digital: 0
+Gas threshold not exceeded.
+BUZZER: OFF
+------------------------
